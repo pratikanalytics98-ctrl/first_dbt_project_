@@ -73,7 +73,8 @@
     const o = await window.lbOpen(); if (o !== 'open' && o !== 'already') return 'open: ' + o;
     const put = await window.lbPut(ep, m.sha); if (!put.startsWith('ok')) return 'put: ' + put;
     let boxes = [];
-    for (let i = 0; i < 40; i++) { await sleep(400); boxes = dlg() ? [...dlg().querySelectorAll('#textbox')] : []; if (boxes.length >= 2) break; }
+    for (let i = 0; i < 40; i++) { await sleep(400); if (dlg() && /Daily upload limit reached/i.test(dlg().innerText)) return 'LIMIT'; boxes = dlg() ? [...dlg().querySelectorAll('#textbox')] : []; if (boxes.length >= 2) break; }
+    await sleep(800); if (dlg() && /Daily upload limit reached/i.test(dlg().innerText)) return 'LIMIT';
     if (boxes.length < 2) return 'no details form';
     await sleep(600);
     setBox(boxes[0], m.title); await sleep(200);
@@ -116,19 +117,25 @@
     const timeTxt = timeInp ? timeInp.value.trim() : '?';
     const norm = s => s.replace(/\s+/g, ' ').replace(/ /g, ' ').trim();
     if (norm(dateTxt) !== norm(m.date) || norm(timeTxt) !== norm(m.time)) return `MISMATCH date=${dateTxt} time=${timeTxt} want ${m.date} ${m.time}`;
-    if (!/Checks complete/i.test(d.innerText)) {
-      for (let i = 0; i < 20 && !/Checks complete/i.test(d.innerText); i++) await sleep(1500);
-    }
     const btn = d.querySelector('#done-button'); btn.click();
     let conf = null;
-    for (let i = 0; i < 30; i++) { await sleep(500); conf = [...document.querySelectorAll('tp-yt-paper-dialog, ytcp-dialog')].find(x => vis(x) && /Video scheduled/i.test(x.innerText)); if (conf) break; }
+    for (let i = 0; i < 30; i++) { await sleep(500); conf = [...document.querySelectorAll('tp-yt-paper-dialog, ytcp-dialog')].find(x => vis(x) && /Video scheduled|Video processing|will be set to public on/i.test(x.innerText)); if (conf) break; }
     if (!conf) return 'no confirmation (maybe still processing): ' + d.innerText.replace(/\s+/g, ' ').slice(-200);
     const txt = conf.innerText.replace(/\s+/g, ' ');
-    const link = (txt.match(/https:\/\/youtube\.com\/shorts\/[\w-]+/) || [''])[0];
+    const link = (txt.match(/https:\/\/(youtube\.com\/shorts|youtu\.be)\/[\w-]+/) || [''])[0];
     const close = [...conf.querySelectorAll('ytcp-button, button')].find(b => /close/i.test(b.innerText));
     if (close) close.click();
     await sleep(800);
     return `${ep} SCHEDULED ${link} | ${txt.slice(0, 120)}`;
   };
+  window.lbClose = async () => {
+    const d = dlg(); if (!vis(d)) return 'no dialog';
+    const x = d.querySelector('#close-button, ytcp-icon-button#close-button') || [...d.querySelectorAll('ytcp-icon-button, button')].find(b => /close/i.test(b.getAttribute('aria-label') || ''));
+    if (x) { x.click(); await sleep(800); }
+    const disc = [...document.querySelectorAll('ytcp-button, button')].find(b => vis(b) && /^\s*(Discard|Close)\s*$/i.test(b.innerText));
+    if (disc) { disc.click(); await sleep(600); }
+    return vis(dlg()) ? 'still open' : 'closed';
+  };
+  window.lbState = () => { const d = dlg(); if (!vis(d)) return 'none'; const sched = d.querySelector('ytcp-visibility-scheduler'); const t = sched ? [...sched.querySelectorAll('input')].map(i => i.value).join(' / ') : ''; return (sched ? sched.querySelector('#datepicker-trigger')?.innerText.trim() + ' | ' + t : '') + ' || ' + d.innerText.replace(/\s+/g, ' ').slice(0, 300); };
   return 'lb.js loaded';
 })();

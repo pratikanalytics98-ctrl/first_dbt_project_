@@ -240,7 +240,8 @@
   "date": "Dec 19, 2026",
   "time": "11:30 PM",
   "et": "2026-12-19 1:00 PM ET",
-  "status": "todo"
+  "status": "scheduled",
+  "video_id": "M8MR4hWJogE"
  },
  {
   "ep": "xmas_hero",
@@ -270,7 +271,8 @@
   "date": "Dec 20, 2026",
   "time": "5:30 AM",
   "et": "2026-12-19 7:00 PM ET",
-  "status": "todo"
+  "status": "scheduled",
+  "video_id": "RSIy7nQkQbY"
  },
  {
   "ep": "b05",
@@ -297,7 +299,8 @@
   "date": "Dec 20, 2026",
   "time": "11:30 PM",
   "et": "2026-12-20 1:00 PM ET",
-  "status": "todo"
+  "status": "scheduled",
+  "video_id": "fFTZ6PMv6vU"
  },
  {
   "ep": "v07",
@@ -324,7 +327,8 @@
   "date": "Dec 21, 2026",
   "time": "5:30 AM",
   "et": "2026-12-20 7:00 PM ET",
-  "status": "todo"
+  "status": "scheduled",
+  "video_id": "mBocCAfWeSo"
  },
  {
   "ep": "b10",
@@ -351,7 +355,8 @@
   "date": "Dec 21, 2026",
   "time": "11:30 PM",
   "et": "2026-12-21 1:00 PM ET",
-  "status": "todo"
+  "status": "scheduled",
+  "video_id": "LfWYF3FMJ40"
  },
  {
   "ep": "v04",
@@ -378,7 +383,8 @@
   "date": "Dec 22, 2026",
   "time": "5:30 AM",
   "et": "2026-12-21 7:00 PM ET",
-  "status": "todo"
+  "status": "scheduled",
+  "video_id": "lMvCFM3ynAM"
  },
  {
   "ep": "xb1",
@@ -405,7 +411,8 @@
   "date": "Dec 22, 2026",
   "time": "11:30 PM",
   "et": "2026-12-22 1:00 PM ET",
-  "status": "todo"
+  "status": "scheduled",
+  "video_id": "X1lgSKWGzdQ"
  },
  {
   "ep": "b09",
@@ -432,7 +439,8 @@
   "date": "Dec 23, 2026",
   "time": "5:30 AM",
   "et": "2026-12-22 7:00 PM ET",
-  "status": "todo"
+  "status": "scheduled",
+  "video_id": "2v9A4QeqLfk"
  },
  {
   "ep": "b07",
@@ -459,7 +467,8 @@
   "date": "Dec 23, 2026",
   "time": "11:30 PM",
   "et": "2026-12-23 1:00 PM ET",
-  "status": "todo"
+  "status": "scheduled",
+  "video_id": "V48oqK5N9P4"
  },
  {
   "ep": "v08",
@@ -486,7 +495,8 @@
   "date": "Dec 24, 2026",
   "time": "5:30 AM",
   "et": "2026-12-23 7:00 PM ET",
-  "status": "todo"
+  "status": "scheduled",
+  "video_id": "gaJWPUF_seU"
  },
  {
   "ep": "b13",
