@@ -9,6 +9,7 @@
   window.lbLoadMan = async () => { window.lbMan = await (await fetch(RAW + 'manifest.json', {cache: 'no-store'})).json(); return window.lbMan.length; };
 
   window.lbOpen = async () => {
+    if (!location.href.includes('UCNNN_tWd1BT5AZgRmadZ0Ow')) return 'WRONG CHANNEL ' + location.href;
     const p0 = document.querySelector('ytcp-uploads-file-picker'); if (vis(p0)) return 'already';
     const btn = [...document.querySelectorAll('button')].find(b => vis(b) && b.getAttribute('aria-label') === 'Create');
     if (!btn) return 'no create button';
