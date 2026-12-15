@@ -21,10 +21,11 @@
    "game",
    "shorts"
   ],
-  "date": "Dec 15, 2026",
-  "time": "11:30 PM",
-  "et": "2026-12-15 1:00 PM ET",
-  "status": "scheduled"
+  "date": "Dec 20, 2026",
+  "time": "5:30 AM",
+  "et": "2026-12-19 7:00 PM ET",
+  "status": "scheduled",
+  "note": "swapped with xmas_hero"
  },
  {
   "ep": "v01",
@@ -268,11 +269,12 @@
    "game",
    "shorts"
   ],
-  "date": "Dec 20, 2026",
-  "time": "5:30 AM",
-  "et": "2026-12-19 7:00 PM ET",
+  "date": "Dec 15, 2026",
+  "time": "11:30 PM",
+  "et": "2026-12-15 1:00 PM ET",
   "status": "scheduled",
-  "video_id": "RSIy7nQkQbY"
+  "video_id": "RSIy7nQkQbY",
+  "note": "moved up from Dec 20 after S2 went viral"
  },
  {
   "ep": "b05",
@@ -739,8 +741,9 @@
   "date": "Dec 15, 2026",
   "time": "11:30 PM",
   "et": "2026-12-15 1:00 PM ET",
-  "status": "todo",
+  "status": "hold",
   "replaces": "b01",
-  "replaces_id": "K8IOfu4SHHg"
+  "replaces_id": "K8IOfu4SHHg",
+  "note": "side test; not tonight"
  }
 ]
