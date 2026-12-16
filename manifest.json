@@ -164,7 +164,7 @@
   "et": "2026-12-17 1:00 PM ET",
   "status": "hold",
   "video_id": "r-o2eFlJUiY",
-  "note": "made private to free Dec 17 1 PM ET for Breaking Song #1"
+  "note": "set to Private Dec 16 to free the slot for song1"
  },
  {
   "ep": "b02",
@@ -925,6 +925,7 @@
   "date": "Dec 17, 2026",
   "time": "11:30 PM",
   "et": "2026-12-17 1:00 PM ET",
-  "status": "todo"
+  "status": "scheduled",
+  "video_id": "Gkbafc2nGv8"
  }
 ]
