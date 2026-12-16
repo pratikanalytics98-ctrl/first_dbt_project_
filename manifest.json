@@ -162,8 +162,9 @@
   "date": "Dec 17, 2026",
   "time": "11:30 PM",
   "et": "2026-12-17 1:00 PM ET",
-  "status": "scheduled",
-  "video_id": "r-o2eFlJUiY"
+  "status": "hold",
+  "video_id": "r-o2eFlJUiY",
+  "note": "made private to free Dec 17 1 PM ET for Breaking Song #1"
  },
  {
   "ep": "b02",
@@ -898,5 +899,32 @@
   "et": "2026-12-20 1:00 PM ET",
   "status": "scheduled",
   "video_id": "iSykw3cl5Qg"
+ },
+ {
+  "ep": "song1",
+  "sha": "f9eab239e74aedf196287f3d06730b7faa05e39cfe0cde2fdca5f214a3fea702",
+  "size": 23846168,
+  "title": "Every Level Is a Note 🎵 Can It Finish the Song? #shorts",
+  "desc": "A bowling ball vs 56 levels. Every level it breaks plays ONE note of a famous song 🎵\nWood, ice, glass, steel... and THE CORE.\n\nDid you guess the song before the reveal? 👇\nWhich song should we break next? Comment it and it could be the next one.\n\nMusic: In the Hall of the Mountain King (Edvard Grieg, 1875, public domain), played by the levels.\n\n#shorts #satisfying #music",
+  "tags": [
+   "every level is a note",
+   "breaking song",
+   "hall of the mountain king",
+   "satisfying",
+   "satisfying music",
+   "bowling ball",
+   "level breaker",
+   "oddly satisfying",
+   "physics",
+   "music",
+   "asmr",
+   "grieg",
+   "guess the song",
+   "shorts"
+  ],
+  "date": "Dec 17, 2026",
+  "time": "11:30 PM",
+  "et": "2026-12-17 1:00 PM ET",
+  "status": "todo"
  }
 ]
