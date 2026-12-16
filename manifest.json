@@ -302,11 +302,12 @@
    "game",
    "shorts"
   ],
-  "date": "Dec 20, 2026",
+  "date": "Dec 28, 2026",
   "time": "11:30 PM",
-  "et": "2026-12-20 1:00 PM ET",
+  "et": "2026-12-28 1:00 PM ET",
   "status": "scheduled",
-  "video_id": "fFTZ6PMv6vU"
+  "video_id": "fFTZ6PMv6vU",
+  "note": "moved from Dec 20 for hero t10"
  },
  {
   "ep": "v07",
@@ -869,5 +870,32 @@
   "et": "2026-12-19 1:00 PM ET",
   "status": "scheduled",
   "video_id": "HXDPDkBcoWU"
+ },
+ {
+  "ep": "t10",
+  "sha": "1d2c19cea7712e42016927579df993397183c7e86cc4c81c85c8a5f43ca584d6",
+  "size": 37312821,
+  "title": "Which Monster Can Break a TRAIN? 🚂💥 #shorts",
+  "desc": "8 monsters vs A STEAM TRAIN (400,000 LBS) 💥 Chihuahua, lobster, grizzly bear, killer whale, alligator, the MEGALODON you keep asking for, a MECHA T-REX... and a mystery monster nobody saw coming.\n\nGuess the winner before the end 👇 Which monster or object should we try next? Your comment could be the next episode.\n\nAll numbers are game values, made for fun.\n\n#shorts #monsters #satisfying",
+  "tags": [
+   "which monster can break it",
+   "train",
+   "steam train",
+   "monster vs train",
+   "megalodon",
+   "mecha t-rex",
+   "capybara",
+   "killer whale",
+   "level breaker",
+   "monster bite",
+   "bite force",
+   "satisfying",
+   "who would win",
+   "shorts"
+  ],
+  "date": "Dec 20, 2026",
+  "time": "11:30 PM",
+  "et": "2026-12-20 1:00 PM ET",
+  "status": "todo"
  }
 ]
