@@ -76,10 +76,11 @@
    "game",
    "shorts"
   ],
-  "date": "Dec 16, 2026",
+  "date": "Dec 24, 2026",
   "time": "11:30 PM",
-  "et": "2026-12-16 1:00 PM ET",
-  "status": "scheduled"
+  "et": "2026-12-24 1:00 PM ET",
+  "status": "scheduled",
+  "note": "moved for t6"
  },
  {
   "ep": "v03",
@@ -130,10 +131,11 @@
    "game",
    "shorts"
   ],
-  "date": "Dec 17, 2026",
+  "date": "Dec 25, 2026",
   "time": "11:30 PM",
-  "et": "2026-12-17 1:00 PM ET",
-  "status": "scheduled"
+  "et": "2026-12-25 1:00 PM ET",
+  "status": "scheduled",
+  "note": "moved for t7"
  },
  {
   "ep": "v06",
@@ -772,9 +774,10 @@
   "date": "Dec 16, 2026",
   "time": "11:30 PM",
   "et": "2026-12-16 1:00 PM ET",
-  "status": "todo",
+  "status": "scheduled",
   "replaces_slot_of": "b03",
-  "move_b03_to": "Dec 24, 2026 11:30 PM"
+  "move_b03_to": "Dec 24, 2026 11:30 PM",
+  "video_id": "xWctLTskxi8"
  },
  {
   "ep": "t7",
@@ -801,8 +804,9 @@
   "date": "Dec 17, 2026",
   "time": "11:30 PM",
   "et": "2026-12-17 1:00 PM ET",
-  "status": "todo",
+  "status": "scheduled",
   "replaces_slot_of": "b08",
-  "move_b08_to": "Dec 25, 2026 11:30 PM"
+  "move_b08_to": "Dec 25, 2026 11:30 PM",
+  "video_id": "mR5H7PjgwnI"
  }
 ]
