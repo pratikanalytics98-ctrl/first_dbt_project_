@@ -159,10 +159,11 @@
    "game",
    "shorts"
   ],
-  "date": "Dec 18, 2026",
-  "time": "5:30 AM",
-  "et": "2026-12-17 7:00 PM ET",
-  "status": "scheduled"
+  "date": "Dec 17, 2026",
+  "time": "11:30 PM",
+  "et": "2026-12-17 1:00 PM ET",
+  "status": "scheduled",
+  "video_id": "r-o2eFlJUiY"
  },
  {
   "ep": "b02",
@@ -802,13 +803,14 @@
    "game",
    "shorts"
   ],
-  "date": "Dec 17, 2026",
-  "time": "11:30 PM",
-  "et": "2026-12-17 1:00 PM ET",
+  "date": "Dec 18, 2026",
+  "time": "5:30 AM",
+  "et": "2026-12-17 7:00 PM ET",
   "status": "scheduled",
   "replaces_slot_of": "b08",
   "move_b08_to": "Dec 25, 2026 11:30 PM",
-  "video_id": "mR5H7PjgwnI"
+  "video_id": "mR5H7PjgwnI",
+  "note": "timing test: hero in the 7 PM ET slot"
  },
  {
   "ep": "t8",
