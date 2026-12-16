@@ -839,10 +839,11 @@
   "date": "Dec 18, 2026",
   "time": "11:30 PM",
   "et": "2026-12-18 1:00 PM ET",
-  "status": "scheduled",
+  "status": "hold",
   "replaces_slot_of": "b02",
   "move_b02_to": "Dec 26, 2026 11:30 PM",
-  "video_id": "xk-oBnoQNpQ"
+  "video_id": "xk-oBnoQNpQ",
+  "note": "Private: replaced by t8b (Kaiju wins)"
  },
  {
   "ep": "t9",
@@ -869,8 +870,9 @@
   "date": "Dec 19, 2026",
   "time": "11:30 PM",
   "et": "2026-12-19 1:00 PM ET",
-  "status": "scheduled",
-  "video_id": "HXDPDkBcoWU"
+  "status": "hold",
+  "video_id": "HXDPDkBcoWU",
+  "note": "Private: replaced by t9b (Golem wins)"
  },
  {
   "ep": "t10",
@@ -951,8 +953,9 @@
   ],
   "date": "Dec 18, 2026",
   "time": "11:30 PM",
-  "status": "todo",
-  "replaces": "t8"
+  "status": "scheduled",
+  "replaces": "t8",
+  "video_id": "toLrRRkcyxk"
  },
  {
   "ep": "t9b",
@@ -977,7 +980,8 @@
   ],
   "date": "Dec 19, 2026",
   "time": "11:30 PM",
-  "status": "todo",
-  "replaces": "t9"
+  "status": "scheduled",
+  "replaces": "t9",
+  "video_id": "enfd9ZVfXj4"
  }
 ]
