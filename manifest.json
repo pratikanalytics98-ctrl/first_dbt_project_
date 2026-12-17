@@ -449,7 +449,7 @@
   "date": "Dec 23, 2026",
   "time": "5:30 AM",
   "et": "2026-12-22 7:00 PM ET",
-  "status": "scheduled",
+  "status": "private",
   "video_id": "2v9A4QeqLfk"
  },
  {
@@ -1010,9 +1010,9 @@
    "music",
    "shorts"
   ],
-  "date": "Dec 19, 2026",
+  "date": "Dec 23, 2026",
   "time": "5:30 AM",
-  "et": "2026-12-18 7:00 PM ET",
+  "et": "2026-12-22 7:00 PM ET",
   "status": "scheduled",
   "video_id": "CC4JUHdLM54"
  },
@@ -1042,6 +1042,7 @@
   "date": "Dec 19, 2026",
   "time": "5:30 AM",
   "et": "2026-12-18 7:00 PM ET",
-  "status": "todo"
+  "status": "scheduled",
+  "video_id": "KyXGlkcoK8o"
  }
 ]
