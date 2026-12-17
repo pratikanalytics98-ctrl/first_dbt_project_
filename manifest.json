@@ -218,7 +218,9 @@
   "date": "Dec 19, 2026",
   "time": "5:30 AM",
   "et": "2026-12-18 7:00 PM ET",
-  "status": "scheduled"
+  "status": "hold",
+  "video_id": "NkeDmu6xrhs",
+  "note": "set Private to free Dec 18 7 PM ET for song2"
  },
  {
   "ep": "b04",
@@ -985,5 +987,32 @@
   "replaces": "t9",
   "video_id": "enfd9ZVfXj4",
   "et": "2026-12-19 10:00 PM ET"
+ },
+ {
+  "ep": "song2",
+  "sha": "8e735ece5f889c7ac0305b9806dcd7b5be59b7878e494c911aa90a152ed4156f",
+  "size": 14704051,
+  "title": "Every Level Is a Note 🎄 Can the Snowball Finish the Song? #shorts",
+  "desc": "A snowball vs 40 levels of ice and glass. Every level it breaks plays ONE note of a famous Christmas song 🎵\n\nDid you guess the song before the reveal? 👇\nWhat should we drop next, and which song should it play?\n\nMusic: Dance of the Sugar Plum Fairy (Pyotr Ilyich Tchaikovsky, 1892, public domain), played by the levels.\n\n#shorts #christmas #satisfying",
+  "tags": [
+   "every level is a note",
+   "breaking song",
+   "sugar plum fairy",
+   "nutcracker",
+   "christmas",
+   "satisfying",
+   "satisfying music",
+   "snowball",
+   "level breaker",
+   "oddly satisfying",
+   "guess the song",
+   "tchaikovsky",
+   "music",
+   "shorts"
+  ],
+  "date": "Dec 19, 2026",
+  "time": "5:30 AM",
+  "et": "2026-12-18 7:00 PM ET",
+  "status": "todo"
  }
 ]
