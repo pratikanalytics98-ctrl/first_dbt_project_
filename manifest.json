@@ -24,8 +24,9 @@
   "date": "Dec 20, 2026",
   "time": "5:30 AM",
   "et": "2026-12-19 7:00 PM ET",
-  "status": "scheduled",
-  "note": "swapped with xmas_hero"
+  "status": "private",
+  "note": "swapped with xmas_hero",
+  "video_id": "K8IOfu4SHHg"
  },
  {
   "ep": "v01",
@@ -79,8 +80,9 @@
   "date": "Dec 24, 2026",
   "time": "11:30 PM",
   "et": "2026-12-24 1:00 PM ET",
-  "status": "scheduled",
-  "note": "moved for t6"
+  "status": "private",
+  "note": "moved for t6",
+  "video_id": "mmfQP5vLC60"
  },
  {
   "ep": "v03",
@@ -134,8 +136,9 @@
   "date": "Dec 25, 2026",
   "time": "11:30 PM",
   "et": "2026-12-25 1:00 PM ET",
-  "status": "scheduled",
-  "note": "moved for t7"
+  "status": "private",
+  "note": "moved for t7",
+  "video_id": "NJxzo-2BJGw"
  },
  {
   "ep": "v06",
@@ -191,7 +194,8 @@
   "date": "Dec 26, 2026",
   "time": "11:30 PM",
   "et": "2026-12-26 1:00 PM ET",
-  "status": "scheduled"
+  "status": "private",
+  "video_id": "a-hHcy9e8aY"
  },
  {
   "ep": "v02",
@@ -247,7 +251,7 @@
   "date": "Dec 27, 2026",
   "time": "11:30 PM",
   "et": "2026-12-27 1:00 PM ET",
-  "status": "scheduled",
+  "status": "private",
   "video_id": "M8MR4hWJogE",
   "note": "moved from Dec 19 for hero t9"
  },
@@ -308,7 +312,7 @@
   "date": "Dec 28, 2026",
   "time": "11:30 PM",
   "et": "2026-12-28 1:00 PM ET",
-  "status": "scheduled",
+  "status": "private",
   "video_id": "fFTZ6PMv6vU",
   "note": "moved from Dec 20 for hero t10"
  },
@@ -365,7 +369,7 @@
   "date": "Dec 21, 2026",
   "time": "11:30 PM",
   "et": "2026-12-21 1:00 PM ET",
-  "status": "scheduled",
+  "status": "private",
   "video_id": "LfWYF3FMJ40"
  },
  {
@@ -421,7 +425,7 @@
   "date": "Dec 22, 2026",
   "time": "11:30 PM",
   "et": "2026-12-22 1:00 PM ET",
-  "status": "scheduled",
+  "status": "private",
   "video_id": "X1lgSKWGzdQ"
  },
  {
@@ -477,7 +481,7 @@
   "date": "Dec 23, 2026",
   "time": "11:30 PM",
   "et": "2026-12-23 1:00 PM ET",
-  "status": "scheduled",
+  "status": "private",
   "video_id": "V48oqK5N9P4"
  },
  {
@@ -953,12 +957,12 @@
    "strongest bite",
    "shorts"
   ],
-  "date": "Dec 19, 2026",
-  "time": "8:30 AM",
+  "date": "Dec 20, 2026",
+  "time": "5:30 AM",
   "status": "scheduled",
   "replaces": "t8",
   "video_id": "toLrRRkcyxk",
-  "et": "2026-12-18 10:00 PM ET"
+  "et": "2026-12-19 7:00 PM ET"
  },
  {
   "ep": "t9b",
