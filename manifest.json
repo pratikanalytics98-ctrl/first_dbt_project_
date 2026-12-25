@@ -509,7 +509,7 @@
   "date": "Dec 27, 2026",
   "time": "5:30 AM",
   "et": "2026-12-26 7:00 PM ET",
-  "status": "scheduled",
+  "status": "private (replaced by meteor1)",
   "video_id": "gaJWPUF_seU"
  },
  {
@@ -1250,7 +1250,8 @@
   "date": "Dec 27, 2026",
   "time": "5:30 AM",
   "et": "2026-12-26 7:00 PM ET",
-  "status": "staged",
-  "note": "replaces v08 Great White vs Killer Whale"
+  "status": "scheduled",
+  "note": "replaces v08 Great White vs Killer Whale",
+  "video_id": "ZtEOU_LaMOE"
  }
 ]
