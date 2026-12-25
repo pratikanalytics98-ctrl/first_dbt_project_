@@ -341,7 +341,7 @@
   "date": "Dec 29, 2026",
   "time": "5:30 AM",
   "et": "2026-12-28 7:00 PM ET",
-  "status": "scheduled",
+  "status": "private (replaced by drink1)",
   "video_id": "mBocCAfWeSo"
  },
  {
@@ -1280,7 +1280,8 @@
   "date": "Dec 29, 2026",
   "time": "5:30 AM",
   "et": "2026-12-28 7:00 PM ET",
-  "status": "staged",
-  "note": "replaces v07 Croc vs Gator"
+  "status": "scheduled",
+  "note": "replaces v07 Croc vs Gator",
+  "video_id": "15pkN_3NpRw"
  }
 ]
