@@ -905,7 +905,7 @@
   "date": "Dec 28, 2026",
   "time": "5:30 AM",
   "et": "2026-12-27 7:00 PM ET",
-  "status": "scheduled",
+  "status": "private (replaced by sour1)",
   "video_id": "iSykw3cl5Qg"
  },
  {
@@ -1220,7 +1220,8 @@
   "date": "Dec 28, 2026",
   "time": "5:30 AM",
   "et": "2026-12-27 7:00 PM ET",
-  "status": "staged",
-  "note": "replaces t10 Train"
+  "status": "scheduled",
+  "note": "replaces t10 Train",
+  "video_id": "rwpFKoVCKRI"
  }
 ]
