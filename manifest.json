@@ -1162,7 +1162,7 @@
   "date": "Dec 26, 2026",
   "time": "5:30 AM",
   "et": "2026-12-25 7:00 PM ET",
-  "status": "scheduled",
+  "status": "private (replaced by scream2)",
   "video_id": "pQJ0ro_3sx8"
  },
  {
@@ -1191,6 +1191,7 @@
   "date": "Dec 26, 2026",
   "time": "5:30 AM",
   "et": "2026-12-25 7:00 PM ET",
-  "status": "ready"
+  "status": "scheduled",
+  "video_id": "0QBbRK_Rvmw"
  }
 ]
