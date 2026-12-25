@@ -1344,7 +1344,8 @@
   "date": "Dec 31, 2026",
   "time": "5:30 AM",
   "et": "2026-12-30 7:00 PM ET",
-  "status": "ready",
-  "note": "new game: hold it in"
+  "status": "scheduled",
+  "note": "new game: hold it in",
+  "video_id": "M2d7-mROAkk"
  }
 ]
