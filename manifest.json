@@ -1376,7 +1376,8 @@
   "date": "Jan 1, 2027",
   "time": "5:30 AM",
   "et": "2026-12-31 7:00 PM ET",
-  "status": "ready",
-  "note": "counter drops by itself: the hamster is inside"
+  "status": "scheduled",
+  "note": "counter drops by itself: the hamster is inside",
+  "video_id": "MlT_aVFQt3M"
  }
 ]
