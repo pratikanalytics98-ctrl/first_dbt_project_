@@ -1217,11 +1217,11 @@
    "black hole",
    "shorts"
   ],
-  "date": "Dec 28, 2026",
+  "date": "Jan 4, 2027",
   "time": "5:30 AM",
-  "et": "2026-12-27 7:00 PM ET",
+  "et": "2027-01-03 7:00 PM ET",
   "status": "scheduled",
-  "note": "replaces t10 Train",
+  "note": "replaces t10 Train | moved from Dec 28 to Jan 4 (wake1 took the slot)",
   "video_id": "rwpFKoVCKRI"
  },
  {
@@ -1473,7 +1473,8 @@
   "date": "Dec 28, 2026",
   "time": "5:30 AM",
   "et": "2026-12-27 7:00 PM ET",
-  "status": "pushed",
-  "note": "loud ladder + tiny winner, follows Scream; takes Sour's slot (Sour -> Jan 4)"
+  "status": "scheduled",
+  "note": "loud ladder + tiny winner, follows Scream; takes Sour's slot (Sour -> Jan 4)",
+  "video_id": "kpEpQFm9l5c"
  }
 ]
