@@ -1408,7 +1408,8 @@
   "date": "Jan 2, 2027",
   "time": "5:30 AM",
   "et": "2027-01-01 7:00 PM ET",
-  "status": "ready",
-  "note": "gem is the contestant; jade wins on toughness (GIA)"
+  "status": "scheduled",
+  "note": "gem is the contestant; jade wins on toughness (GIA)",
+  "video_id": "g9cf9UlLCEQ"
  }
 ]
