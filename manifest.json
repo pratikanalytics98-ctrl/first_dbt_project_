@@ -1473,7 +1473,7 @@
   "date": "Dec 28, 2026",
   "time": "5:30 AM",
   "et": "2026-12-27 7:00 PM ET",
-  "status": "scheduled",
+  "status": "private (replaced by wake2)",
   "note": "loud ladder + tiny winner, follows Scream; takes Sour's slot (Sour -> Jan 4)",
   "video_id": "kpEpQFm9l5c"
  },
@@ -1507,7 +1507,8 @@
   "date": "Dec 28, 2026",
   "time": "5:30 AM",
   "et": "2026-12-27 7:00 PM ET",
-  "status": "pushed",
-  "note": "new opening: he smashes the alarm clock (SNOOZE!) at 0.7 s; replaces wake1"
+  "status": "scheduled",
+  "note": "new opening: he smashes the alarm clock (SNOOZE!) at 0.7 s; replaces wake1",
+  "video_id": "EYARx5xkciY"
  }
 ]
