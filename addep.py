@@ -8,7 +8,7 @@ m=json.load(open(p)); E={e['ep']:e for e in m}
 for ep in sys.argv[1:]:
     old,f=N[ep]; n=copy.deepcopy(E[old]); n.pop('video_id',None); shutil.copy(O+f+'.mp4',ep+'.mp4'); d=open(ep+'.mp4','rb').read(); n.update(ep=ep,sha=hashlib.sha256(d).hexdigest(),size=len(d),status='pushed',note='brand v2 theme of '+old)
     if ep in X: a,b=X[ep]; assert a in n['desc'],n['desc']; n['desc']=n['desc'].replace(a,b)
-    elif ep!='drink2': n['desc']=n['desc'].replace('New Shorts every day','Did you spot Nugget, the hamster with the gold tooth? \U0001F439\n\nNew Shorts every day',1); assert 'Nugget' in n['desc'],n['desc']
+    else: n['desc']=n['desc'].replace('New Shorts every day','Did you spot Nugget, the hamster with the gold tooth? \U0001F439\n\nNew Shorts every day',1); assert 'Nugget' in n['desc'],n['desc']
     n['desc']=n['desc'].replace('Two new Shorts every day','New Shorts every day')
     if 'Nugget' in n['desc'] and 'nugget the hamster' not in n['tags']: n['tags']=n['tags'][:-1]+['nugget the hamster']+n['tags'][-1:]
     m=[e for e in m if e['ep']!=ep]+[n]; print(ep,n['date'],n['time'],n['size'],n['title'],sum(map(len,n['tags']))); print(n['desc'][:330].replace('\n',' / '))
