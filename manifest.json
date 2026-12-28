@@ -1220,7 +1220,7 @@
   "date": "Jan 1, 2027",
   "time": "5:30 PM",
   "et": "2027-01-01 7:00 AM ET",
-  "status": "scheduled",
+  "status": "private (replaced by sour2)",
   "note": "replaces t10 Train | moved from Dec 28 to Jan 4 (wake1 took the slot)",
   "video_id": "rwpFKoVCKRI"
  },
@@ -1280,7 +1280,7 @@
   "date": "Dec 30, 2026",
   "time": "5:30 PM",
   "et": "2026-12-30 7:00 AM ET",
-  "status": "scheduled",
+  "status": "private (replaced by drink2)",
   "note": "moved from Dec 29 so the New Year ball gets more run-up",
   "video_id": "15pkN_3NpRw"
  },
@@ -1439,7 +1439,7 @@
   "date": "Dec 31, 2026",
   "time": "5:30 PM",
   "et": "2026-12-31 7:00 AM ET",
-  "status": "scheduled",
+  "status": "private (replaced by lung2)",
   "note": "baton-pass ladder; whale 436 breaths; first with infl.py + beach set",
   "video_id": "hhgqS8JHqYA"
  },
@@ -1538,7 +1538,7 @@
   "date": "Dec 29, 2026",
   "time": "5:30 PM",
   "et": "2026-12-29 7:00 AM ET",
-  "status": "scheduled",
+  "status": "private (replaced by loop2)",
   "note": "TEST: 9 s perfect loop, monster food chain; first evening slot of two-a-day",
   "video_id": "ns30d0vv3UY"
  },
@@ -1570,7 +1570,7 @@
   "date": "Dec 30, 2026",
   "time": "5:30 AM",
   "et": "2026-12-29 7:00 PM ET",
-  "status": "scheduled",
+  "status": "private (replaced by gem3)",
   "note": "TEST: clean bright look of gem1, same audio; proven slot",
   "video_id": "s4te4EKJikA"
  },
@@ -1602,7 +1602,7 @@
   "date": "Jan 1, 2027",
   "time": "5:30 AM",
   "et": "2026-12-31 7:00 PM ET",
-  "status": "scheduled",
+  "status": "private (replaced by jaw3)",
   "note": "clean bright look of jaw1, 0.4 s dead pause cut",
   "video_id": "qWOPZ99mhaI"
  },
@@ -1634,8 +1634,9 @@
   "date": "Dec 29, 2026",
   "time": "5:30 PM",
   "et": "2026-12-29 7:00 AM ET",
-  "status": "pushed",
-  "note": "brand v2 theme of loop1"
+  "status": "scheduled",
+  "note": "brand v2 theme of loop1",
+  "video_id": "2STZOtu-utQ"
  },
  {
   "ep": "gem3",
@@ -1666,8 +1667,9 @@
   "date": "Dec 30, 2026",
   "time": "5:30 AM",
   "et": "2026-12-29 7:00 PM ET",
-  "status": "pushed",
-  "note": "brand v2 theme of gem2"
+  "status": "scheduled",
+  "note": "brand v2 theme of gem2",
+  "video_id": "gmk5gbOKwiA"
  },
  {
   "ep": "jaw3",
@@ -1698,8 +1700,9 @@
   "date": "Jan 1, 2027",
   "time": "5:30 AM",
   "et": "2026-12-31 7:00 PM ET",
-  "status": "pushed",
-  "note": "brand v2 theme of jaw2"
+  "status": "scheduled",
+  "note": "brand v2 theme of jaw2",
+  "video_id": "ASw2tMfpYzM"
  },
  {
   "ep": "sour2",
@@ -1728,8 +1731,9 @@
   "date": "Jan 1, 2027",
   "time": "5:30 PM",
   "et": "2027-01-01 7:00 AM ET",
-  "status": "pushed",
-  "note": "brand v2 theme of sour1"
+  "status": "scheduled",
+  "note": "brand v2 theme of sour1",
+  "video_id": "NDyvOOAQ6W8"
  },
  {
   "ep": "drink2",
@@ -1758,8 +1762,9 @@
   "date": "Dec 30, 2026",
   "time": "5:30 PM",
   "et": "2026-12-30 7:00 AM ET",
-  "status": "pushed",
-  "note": "brand v2 theme of drink1"
+  "status": "scheduled",
+  "note": "brand v2 theme of drink1",
+  "video_id": "59ylVAOHkCc"
  },
  {
   "ep": "lung2",
@@ -1789,7 +1794,8 @@
   "date": "Dec 31, 2026",
   "time": "5:30 PM",
   "et": "2026-12-31 7:00 AM ET",
-  "status": "pushed",
-  "note": "brand v2 theme of lung1"
+  "status": "scheduled",
+  "note": "brand v2 theme of lung1",
+  "video_id": "KpsTttTa1EI"
  }
 ]
