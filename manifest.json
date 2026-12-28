@@ -1376,7 +1376,7 @@
   "date": "Jan 1, 2027",
   "time": "5:30 AM",
   "et": "2026-12-31 7:00 PM ET",
-  "status": "scheduled",
+  "status": "private (replaced by jaw2)",
   "note": "counter drops by itself: the hamster is inside",
   "video_id": "MlT_aVFQt3M"
  },
@@ -1602,7 +1602,8 @@
   "date": "Jan 1, 2027",
   "time": "5:30 AM",
   "et": "2026-12-31 7:00 PM ET",
-  "status": "pushed",
-  "note": "clean bright look of jaw1, 0.4 s dead pause cut"
+  "status": "scheduled",
+  "note": "clean bright look of jaw1, 0.4 s dead pause cut",
+  "video_id": "qWOPZ99mhaI"
  }
 ]
