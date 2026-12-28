@@ -1217,9 +1217,9 @@
    "black hole",
    "shorts"
   ],
-  "date": "Jan 4, 2027",
-  "time": "5:30 AM",
-  "et": "2027-01-03 7:00 PM ET",
+  "date": "Jan 1, 2027",
+  "time": "5:30 PM",
+  "et": "2027-01-01 7:00 AM ET",
   "status": "scheduled",
   "note": "replaces t10 Train | moved from Dec 28 to Jan 4 (wake1 took the slot)",
   "video_id": "rwpFKoVCKRI"
@@ -1278,8 +1278,8 @@
    "shorts"
   ],
   "date": "Dec 30, 2026",
-  "time": "5:30 AM",
-  "et": "2026-12-29 7:00 PM ET",
+  "time": "5:30 PM",
+  "et": "2026-12-30 7:00 AM ET",
   "status": "scheduled",
   "note": "moved from Dec 29 so the New Year ball gets more run-up",
   "video_id": "15pkN_3NpRw"
@@ -1408,7 +1408,7 @@
   "date": "Jan 2, 2027",
   "time": "5:30 AM",
   "et": "2027-01-01 7:00 PM ET",
-  "status": "scheduled",
+  "status": "private (replaced by gem2)",
   "note": "gem is the contestant; jade wins on toughness (GIA)",
   "video_id": "g9cf9UlLCEQ"
  },
@@ -1436,9 +1436,9 @@
    "animation",
    "shorts"
   ],
-  "date": "Jan 3, 2027",
-  "time": "5:30 AM",
-  "et": "2027-01-02 7:00 PM ET",
+  "date": "Dec 31, 2026",
+  "time": "5:30 PM",
+  "et": "2026-12-31 7:00 AM ET",
   "status": "scheduled",
   "note": "baton-pass ladder; whale 436 breaths; first with infl.py + beach set",
   "video_id": "hhgqS8JHqYA"
@@ -1539,7 +1539,8 @@
   "time": "5:30 PM",
   "et": "2026-12-29 7:00 AM ET",
   "status": "scheduled",
-  "note": "TEST: 9 s perfect loop, monster food chain; first evening slot of two-a-day"
+  "note": "TEST: 9 s perfect loop, monster food chain; first evening slot of two-a-day",
+  "video_id": "ns30d0vv3UY"
  },
  {
   "ep": "gem2",
@@ -1569,7 +1570,39 @@
   "date": "Dec 30, 2026",
   "time": "5:30 AM",
   "et": "2026-12-29 7:00 PM ET",
+  "status": "scheduled",
+  "note": "TEST: clean bright look of gem1, same audio; proven slot",
+  "video_id": "s4te4EKJikA"
+ },
+ {
+  "ep": "jaw2",
+  "sha": "efc2b9f3f8576c67c170042eff4e17e372266070b70adbc547d213162f23b1cb",
+  "size": 34791266,
+  "title": "Who Can Eat the World's Biggest JAWBREAKER? 🍭🦷 #shorts",
+  "desc": "100 layers of candy. A human, a grizzly, a saltwater croc, T. rex and megalodon all take a bite. But watch the counter when nobody is biting... 👀\n\nWhen did you work out who was doing it? 👇\n\nThe real record: the largest jawbreaker ever made weighed 27.8 lbs (Nick Calderaro, Oak Leaf Confections, Canada, 2003, Guinness World Records). Ours is a lot bigger, and pure cartoon.\n\nReal jawbreakers really can break teeth. Lick, don't bite.\n\nFirst Short of 2027 from Level Breaker! Two new Shorts every day.\n\n#shorts #jawbreaker #candy",
+  "tags": [
+   "jawbreaker",
+   "giant jawbreaker",
+   "world's biggest jawbreaker",
+   "jawbreaker candy",
+   "hardest candy",
+   "candy",
+   "who can eat",
+   "megalodon",
+   "t rex",
+   "saltwater crocodile",
+   "grizzly bear",
+   "hamster",
+   "satisfying",
+   "satisfying candy",
+   "level breaker",
+   "animation",
+   "shorts"
+  ],
+  "date": "Jan 1, 2027",
+  "time": "5:30 AM",
+  "et": "2026-12-31 7:00 PM ET",
   "status": "pushed",
-  "note": "TEST: clean bright look of gem1, same audio; proven slot"
+  "note": "clean bright look of jaw1, 0.4 s dead pause cut"
  }
 ]
