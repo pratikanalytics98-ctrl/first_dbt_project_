@@ -1823,10 +1823,11 @@
   "date": "Jan 2, 2027",
   "time": "5:30 AM",
   "et": "2027-01-01 7:00 PM ET",
-  "status": "pushed",
+  "status": "scheduled",
   "note": "clean-face ladder",
   "sha": "5af32871ca748f045579e63be5b1d46e5e9b4740a602289a07d8afdd300d2382",
-  "size": 22796554
+  "size": 22796554,
+  "video_id": "S59Z187rZbI"
  },
  {
   "ep": "fall1",
@@ -1853,9 +1854,10 @@
   "date": "Jan 2, 2027",
   "time": "5:30 PM",
   "et": "2027-01-02 7:00 AM ET",
-  "status": "pushed",
+  "status": "scheduled",
   "note": "loop no. 2",
   "sha": "d4d86b5fae14bf48581f085caf01dc8fb6333452248b5f68261085e29a46cbc7",
-  "size": 19758964
+  "size": 19758964,
+  "video_id": "H0t9ArTj9_E"
  }
 ]
