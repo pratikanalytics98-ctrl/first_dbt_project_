@@ -2015,7 +2015,8 @@
   "note": "last-gap wave + squish engine; octopus fact real",
   "sha": "9fef0aafb5a2aebe9131ccfd7cbd9319867bbffc79f9c81dbb2a3d55b69920e0",
   "size": 10399451,
-  "status": "pushed"
+  "status": "scheduled",
+  "video_id": "Y9nwMBC_26M"
  },
  {
   "ep": "moon2",
@@ -2046,6 +2047,7 @@
   "note": "steel cable wave + teeth; moon is a lamp",
   "sha": "63acb9255f120fdd7ae1f47c22fa3bedc0f85766eb6298a604e1b8372892c413",
   "size": 10783216,
-  "status": "pushed"
+  "status": "scheduled",
+  "video_id": "vURzZUwKjvo"
  }
 ]
